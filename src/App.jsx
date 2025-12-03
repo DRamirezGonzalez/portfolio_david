@@ -67,7 +67,7 @@ const experienceData = [
 // TODO: Cambia este ID por el ID de tu video de YouTube
 // El ID es la parte después de "watch?v=" en la URL de YouTube
 // Ejemplo: https://www.youtube.com/watch?v=dQw4w9WgXcQ -> ID: dQw4w9WgXcQ
-const YOUTUBE_VIDEO_ID = 'dQw4w9WgXcQ'
+const YOUTUBE_VIDEO_ID = 'JfB3LZ1XFak' 
 
 // ============================================
 // COMPONENTES

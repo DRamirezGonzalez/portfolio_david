@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-gray-900 via-cyan-900 to-blue-900 text-white;
+    @apply min-h-screen;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .glass-strong {
+    @apply bg-white/15 backdrop-blur-lg border border-white/30;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.5),
+                0 0 40px rgba(168, 85, 247, 0.3),
+                0 0 60px rgba(59, 130, 246, 0.2);
+  }
+  
+  .neon-border {
+    box-shadow: 0 0 10px rgba(34, 211, 238, 0.6),
+                inset 0 0 10px rgba(34, 211, 238, 0.1);
+  }
+}
+
